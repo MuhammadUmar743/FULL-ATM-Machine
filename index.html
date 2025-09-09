@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="atm">
+   <button id="cornerBackBtn" class="corner-back hidden">⬅</button>
+    <h1 class="title">💳 ATM Machine</h1>
+
+    <!-- Insert Card Screen -->
+    <div id="insertCard">
+      <button id="btnInsertCard" class="vip-btn">Insert Card</button>
+    </div>
+
+    <!-- Welcome / PIN Screen -->
+    <div id="welcome" class="hidden">
+        <button id="welcomeBackBtn" class="corner-back">⬅</button>
+      <h2>Enter your PIN</h2>
+      <input type="password" id="pinInput" maxlength="4" placeholder="****" class="input">
+      <div class="flex">
+        <button id="btnEnter" class="vip-btn">Enter</button>
+        <button id="btnReset" class="vip-btn">Reset</button>
+      </div>
+      <p id="pinMsg" class="muted"></p>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="menu" class="hidden">
+      <h2>Main Menu</h2>
+      <p>Balance: ₨ <span id="balVal">0</span></p>
+      <div class="flex">
+        <button data-action="withdraw" class="vip-btn">Withdraw</button>
+        <button data-action="deposit" class="vip-btn">Deposit</button>
+        <button data-action="history" class="vip-btn">Transactions</button>
+        <button data-action="changePin" class="vip-btn">Change PIN</button>
+      </div>
+     
+  <div id="app">
+    <div id="actionArea"></div>
+  </div>
+ 
+
+      <p id="result"></p>
+
+      <!-- Transactions container hidden by default -->
+      <div id="transactionsBox" class="hidden">
+        <h3>Recent Transactions</h3>
+        <div id="txList"></div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
